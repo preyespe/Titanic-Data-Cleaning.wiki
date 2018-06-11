@@ -1,6 +1,6 @@
 Welcome to the Titanic-Data-Cleaning wiki!
 
-## Organizacion de la Practica
+## Organización de la Práctica
 
 ## Origen de los datos
 La fuente de los datos, esta compuesta por los siguients (3) archivos, extraidos desde el sitio web [KAGGLE](https://www.kaggle.com/c/titanic/data):
